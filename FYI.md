@@ -11,6 +11,18 @@ HOST:                        0.0.0.0
 NODE_ENV:                    production
 NPM_CONFIG_PRODUCTION:       false
 SIGN_OUT_ENDPOINT:           https://oauth2-provider-01.herokuapp.com/api/v1/users/sign_out.json
+
+$ heroku config --app nuxtjs-project-02
+=== nuxtjs-project-02 Config Vars
+AUTH_AUTHORIZATION_ENDPOINT: https://oauth2-provider-01.herokuapp.com/oauth/authorize
+AUTH_CLIENT_ID:              e0a04fc9eb9a59cc3f24e48e5f61ca1728301d42661b09fffc376b1e79d281e8
+AUTH_CLIENT_SECRET:          fcef48ef0549d37f2f2843529bd91280b23342884e736c7c0a3a1d9120908d95
+AUTH_REVOKE_ENDPOINT:        https://oauth2-provider-01.herokuapp.com/oauth/revoke
+AUTH_USERINFO_ENDPOINT:      https://oauth2-provider-01.herokuapp.com/api/v1/me.json
+HOST:                        0.0.0.0
+NODE_ENV:                    production
+NPM_CONFIG_PRODUCTION:       false
+SIGN_OUT_ENDPOINT:           https://oauth2-provider-01.herokuapp.com/api/v1/users/sign_out.json
 ```
 
 ## Local
