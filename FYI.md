@@ -1,6 +1,6 @@
 ## Heroku
 ```
-$ heroku config
+$ heroku config --app nuxtjs-project-01
 === nuxtjs-project-01 Config Vars
 AUTH_AUTHORIZATION_ENDPOINT: https://oauth2-provider-01.herokuapp.com/oauth/authorize
 AUTH_CLIENT_ID:              e908d9cf11484b4717207457e6ad49faf97388e7c3d9b6266ab088374757de3f
